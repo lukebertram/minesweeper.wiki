@@ -20,7 +20,7 @@ updating css styles via themes
 
 
 Minimum:
-Game board with randomly generated “mines”
+Game board with randomly generated “mines”. Board is not gray!
 Difficulty dropdown menu with a preset number of mines (3x3 with 1 mine)
 A way to set a marker on a tile to mark potential bombs
 Different appearances to visually indicate different states

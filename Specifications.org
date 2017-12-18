@@ -34,4 +34,4 @@ Stretch goals:
 1. Number of flags placed (tied to the number of mines)
 2. Timer
 3. Alternate themes selectable mid game
-to the minesweeper wiki!
+
